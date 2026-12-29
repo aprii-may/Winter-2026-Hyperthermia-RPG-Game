@@ -1,2 +1,2 @@
-# Winter-2026-Hyperthermia-Theme-Game
+#Hyperthermia Game
 2D Pixel RPG 
